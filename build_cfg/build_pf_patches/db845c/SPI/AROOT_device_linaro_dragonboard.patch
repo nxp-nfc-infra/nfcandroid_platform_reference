@@ -1,12 +1,13 @@
 diff --git a/db845c.mk b/db845c.mk
-index c83da69..ce912fc 100644
+index c83da69..ca79235 100644
 --- a/db845c.mk
 +++ b/db845c.mk
-@@ -5,6 +5,7 @@ $(call inherit-product, device/linaro/dragonboard/shared/graphics/drm_hwcomposer
+@@ -5,6 +5,8 @@ $(call inherit-product, device/linaro/dragonboard/shared/graphics/drm_hwcomposer
  $(call inherit-product, device/linaro/dragonboard/shared/graphics/mesa/device.mk)
  $(call inherit-product, device/linaro/dragonboard/shared/graphics/minigbm_msm/device.mk)
  $(call inherit-product, device/linaro/dragonboard/db845c/device.mk)
 +$(call inherit-product, vendor/nxp/nfc/device-nfc.mk)
++$(call inherit-product, vendor/nxp/emvco/device-emvco.mk)
  
  #Boot with Android boot image header v3
  ifeq ($(TARGET_KERNEL_USE),5.4)
